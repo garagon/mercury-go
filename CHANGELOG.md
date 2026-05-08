@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.4 (2026-05-08)
+
+Full Changelog: [v0.6.3...v0.6.4](https://github.com/MercuryTechnologies/mercury-go/compare/v0.6.3...v0.6.4)
+
+### Chores
+
+* update OpenAPI spec from 0cde29c1f4502d1067f547752b695d75aa4f0dd9 ([0f6b028](https://github.com/MercuryTechnologies/mercury-go/commit/0f6b0286b4202f6881de6430c7a728b53dbef771))
+
 ## 0.6.3 (2026-05-07)
 
 Full Changelog: [v0.6.2...v0.6.3](https://github.com/MercuryTechnologies/mercury-go/compare/v0.6.2...v0.6.3)
